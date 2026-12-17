@@ -19,6 +19,8 @@ pipeline {
                 echo "提交 ID: ${env.GIT_COMMIT}"
                 sh 'ls -la'
                 sh 'cat README.md'
+                sh 'bash test.sh'
+                sh 'bash test_t.sh'
             }
         }
     }
